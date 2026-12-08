@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="CyberSafe — интерактивный образовательный проект о кибербезопасности.">
+  <title>CyberSafe — цифровая безопасность</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="CyberSafe — главная">
+      <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 7v8c0 7.2-4.6 12-11 14C9.6 27 5 22.2 5 15V7l11-4Z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m11 16 3.2 3.2L21.5 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span>Cyber<span>Safe</span></span>
+    </a>
+    <nav class="nav" id="mainNav">
+      <a href="#threats">Угрозы</a><a href="#trainer">Тренажёр</a><a href="#quiz">Тест</a><a href="#protection">Защита</a>
+    </nav>
+    <div class="top-actions"><button class="search-open" id="searchOpen" aria-label="Открыть поиск">⌕</button><button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button><a class="header-cta" href="#threats">Начать обучение <span>↗</span></a></div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> ТВОЯ БЕЗОПАСНОСТЬ — В ТВОИХ РУКАХ</div>
+        <h1>Будь умнее<br>кибер<span class="gradient-text">угроз.</span></h1>
+        <p class="hero-lead">Интернет открывает огромные возможности. Научись замечать цифровые опасности, распознавать обман и защищать то, что действительно важно.</p>
+        <div class="hero-buttons"><a class="button button-primary" href="#threats">Начать обучение <span>→</span></a><a class="button button-quiet" href="#trainer"><span class="play-icon">▶</span> Проверить себя</a></div>
+        <div class="hero-stats"><div><strong>06</strong><span>видов угроз</span></div><i></i><div><strong>18</strong><span>вопросов в тесте</span></div><i></i><div><strong>100%</strong><span>безопасная практика</span></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="shield-card">
+          <div class="shield-top"><span class="status-dot"></span> СИСТЕМА ЗАЩИЩЕНА <span class="dots">•••</span></div>
+          <div class="big-shield"><svg viewBox="0 0 180 190"><path d="M90 8 158 33v49c0 46-28 79-68 99C50 161 22 128 22 82V33L90 8Z" fill="url(#shieldGrad)" stroke="#64e4ca" stroke-width="2"/><path d="M90 28 140 47v35c0 34-19 59-50 77-31-18-50-43-50-77V47l50-19Z" fill="none" stroke="#a3fff0" stroke-opacity=".35"/><path d="m61 94 19 19 40-43" fill="none" stroke="#e8fff9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="shieldGrad" x1="30" y1="10" x2="150" y2="170"><stop stop-color="#1b756e"/><stop offset="1" stop-color="#102c3e"/></linearGradient></defs></svg></div>
+          <div class="scan-line"></div><div class="shield-caption"><span>УРОВЕНЬ БЕЗОПАСНОСТИ</span><strong>Высокий</strong><div class="meter"><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
+        </div>
+        <div class="float-tag tag-threat"><span>⌁</span><div><b>Угроза обнаружена</b><small>Фишинговое сообщение</small></div><em>!</em></div>
+        <div class="float-tag tag-lock"><span>⌑</span><div><b>Данные под защитой</b><small>2FA активна</small></div><em>✓</em></div>
+      </div>
+      <div class="hero-bottom-note"><span>01 / 04</span><span class="note-line"></span><span>ОБУЧЕНИЕ · ПРАКТИКА · ЗАЩИТА</span></div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div class="section-kicker">ПОЧЕМУ ЭТО ВАЖНО <span>✳</span></div>
+      <div class="intro-grid"><h2>Одна ошибка в сети<br>может стоить <span class="muted-accent">дорого.</span></h2><div><p>Пароли, фотографии, переписки и банковские данные — всё это часть нашей цифровой жизни. Киберпреступники используют технологии и человеческую невнимательность, чтобы получить к ним доступ.</p><p class="subtle">Знание типичных схем помогает остановиться до того, как станет слишком поздно.</p></div></div>
+    </section>
+
+    <section class="threats-section section-wrap" id="threats">
+      <div class="section-heading"><div><div class="section-kicker">01 / ИЗУЧАЙ</div><h2>Знакомься с угрозами<span class="accent-dot">.</span></h2><p>Шесть распространённых видов киберугроз. Выбери карточку, чтобы узнать, как они работают и как от них защититься.</p></div><div class="heading-side"><span class="mini-shield">⌑</span><span>БАЗА ЗНАНИЙ<br><b>06 МОДУЛЕЙ</b></span></div></div>
+      <div class="threat-grid" id="threatGrid"></div>
+    </section>
+
+    <section class="trainer-section" id="trainer">
+      <div class="section-wrap trainer-wrap">
+        <div class="section-heading light-heading"><div><div class="section-kicker">02 / ТРЕНИРУЙСЯ</div><h2>Поймай фишинг<span class="accent-dot">.</span></h2><p>Мошеннические сообщения не всегда выглядят подозрительно. Проверь, насколько хорошо ты замечаешь тревожные сигналы.</p></div><div class="trainer-count"><b id="trainerCount">01</b><span>/ 04 СЦЕНАРИЯ</span></div></div>
+        <div class="trainer-layout">
+          <div class="mail-window">
+            <div class="mail-toolbar"><span></span><span></span><span></span><label>УЧЕБНЫЙ ПОЧТОВЫЙ ЯЩИК</label><b>•••</b></div>
+            <div class="mail-content"><div class="mail-label">НОВОЕ СООБЩЕНИЕ <span>СЕЙЧАС</span></div><div class="mail-subject" id="mailSubject">Важное уведомление о безопасности</div><div class="mail-from"><div class="avatar" id="mailAvatar">?</div><div><b id="mailSender">Служба поддержки</b><small id="mailAddress">support@example.invalid</small></div><span class="mail-time">10:42</span></div><div class="mail-body" id="mailBody"></div><div class="mail-footnote">Учебный пример. Все адреса и ссылки вымышлены и не ведут на реальные сайты.</div></div>
+          </div>
+          <div class="trainer-question"><div class="question-tag"><span class="pulse"></span> ТВОЁ РЕШЕНИЕ</div><h3>Это сообщение<br><span class="text-mint">безопасно?</span></h3><p>Внимательно изучи отправителя, содержание и просьбы в письме. Затем выбери ответ.</p><div class="answer-options"><button class="answer-option" data-answer="safe"><span class="option-letter">A</span> Это обычное сообщение <span class="option-check">○</span></button><button class="answer-option" data-answer="phishing"><span class="option-letter">B</span> Это может быть фишинг <span class="option-check">○</span></button></div><button class="button button-mint" id="checkPhishing" disabled>Проверить ответ <span>→</span></button><div class="feedback" id="phishingFeedback" aria-live="polite"></div><button class="next-scenario" id="nextScenario" hidden>Следующее сообщение →</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-section section-wrap" id="quiz">
+      <div class="section-heading"><div><div class="section-kicker">03 / ПРОВЕРЬ ЗНАНИЯ</div><h2>Готов к проверке<span class="accent-dot">?</span></h2><p>18 вопросов по основам кибербезопасности. Варианты и порядок вопросов перемешиваются при каждом запуске.</p></div><div class="quiz-badge"><span>✳</span> ИТОГОВЫЙ ТЕСТ</div></div>
+      <div class="quiz-panel" id="quizPanel"><div class="quiz-start"><div class="quiz-icon">✳</div><div><span class="quiz-overline">ТЕСТИРОВАНИЕ · 18 ВОПРОСОВ</span><h3>Проверь, что ты усвоил</h3><p>Выбери один правильный ответ в каждом вопросе. В конце увидишь результат и рекомендации.</p><div class="quiz-meta"><span>◷ Около 5 минут</span><span>✓ Одна попытка без ограничений</span><span>↻ Можно пройти повторно</span></div></div><button class="button button-primary" id="startQuiz">Начать тест <span>→</span></button></div></div>
+      <div class="progress-strip"><div><span>ТВОЙ ПРОГРЕСС</span><b id="progressLabel">Обучение только начинается</b></div><div class="progress-track"><span id="progressBar"></span></div><strong id="progressPercent">0%</strong></div>
+    </section>
+
+    <section class="protection-section" id="protection">
+      <div class="section-wrap">
+        <div class="section-heading"><div><div class="section-kicker">04 / ЗАЩИЩАЙСЯ</div><h2>Привычки сильнее угроз<span class="accent-dot">.</span></h2><p>Несколько простых действий заметно снижают риск столкнуться с кибератакой.</p></div><div class="protection-mark">CS<span>/</span>SAFE</div></div>
+        <div class="protection-grid">
+          <article class="protect-card"><div class="protect-icon">⌑</div><span class="protect-number">01</span><h3>Уникальные пароли</h3><p>Используй длинные пароли, разные для каждого сервиса. Менеджер паролей поможет не держать их в голове.</p></article>
+          <article class="protect-card"><div class="protect-icon">◈</div><span class="protect-number">02</span><h3>Двухфакторная защита</h3><p>Включи MFA или 2FA. Дополнительное подтверждение усложняет доступ к аккаунту даже при утечке пароля.</p></article>
+          <article class="protect-card"><div class="protect-icon">↗</div><span class="protect-number">03</span><h3>Проверяй ссылки</h3><p>Не переходи по неожиданным ссылкам. Проверяй домен и открывай сайты вручную через закладки.</p></article>
+          <article class="protect-card"><div class="protect-icon">⟳</div><span class="protect-number">04</span><h3>Обновляй устройства</h3><p>Устанавливай обновления системы, браузера и приложений: они закрывают известные уязвимости.</p></article>
+          <article class="protect-card"><div class="protect-icon">⬇</div><span class="protect-number">05</span><h3>Скачивай безопасно</h3><p>Используй официальные магазины и сайты разработчиков. Избегай неизвестных сборок и «кряков».</p></article>
+          <article class="protect-card"><div class="protect-icon">▣</div><span class="protect-number">06</span><h3>Делай резервные копии</h3><p>Храни важные файлы в резервной копии, отделённой от основного устройства, и проверяй её восстановление.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sources-section section-wrap">
+      <div class="sources-box"><div><div class="section-kicker">УЗНАЙ БОЛЬШЕ</div><h2>Знания — тоже защита.</h2><p>Материалы для самостоятельного изучения от организаций, которые занимаются кибербезопасностью.</p></div><div class="source-links"><a href="https://www.cisa.gov/resources-tools/resources/cybersecurity-best-practices" target="_blank" rel="noopener">CISA <span>Рекомендации по кибербезопасности ↗</span></a><a href="https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/phishing" target="_blank" rel="noopener">NIST <span>Как распознавать фишинг ↗</span></a></div></div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark small-mark">⌑</span><span>Cyber<span>Safe</span></span></a><p>Учись замечать угрозы. Действуй осознанно.</p><span>ОБРАЗОВАТЕЛЬНЫЙ ПРОЕКТ · 2026</span></footer>
+
+  <div class="modal-backdrop" id="threatModal" hidden><div class="threat-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Закрыть">×</button><div class="modal-icon" id="modalIcon"></div><div class="section-kicker">МОДУЛЬ ОБУЧЕНИЯ</div><h2 id="modalTitle"></h2><p class="modal-description" id="modalDescription"></p><div class="modal-columns"><div><h4>КАК ПРОЯВЛЯЕТСЯ</h4><p id="modalExample"></p></div><div><h4>КАК ЗАЩИТИТЬСЯ</h4><p id="modalProtection"></p></div></div><button class="button button-primary" id="modalDone">Понятно, дальше <span>→</span></button></div></div>
+  <div class="search-overlay" id="searchOverlay" hidden><div class="search-box"><button id="searchClose" class="modal-close">×</button><div class="section-kicker">ПОИСК ПО CYBERSAFE</div><input id="siteSearch" type="search" placeholder="Например, фишинг..." autocomplete="off"><div id="searchResults" class="search-results"><span>Начни вводить название угрозы или тему.</span></div></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
